@@ -1,0 +1,15 @@
+{
+  "name": "fsd-mt2-seta-student-api",
+  "version": "1.0.0",
+  "description": "Student Record Management REST API using Express.js, MongoDB and Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["express", "mongodb", "mongoose", "rest-api"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
